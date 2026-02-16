@@ -3,9 +3,6 @@
 ### Classes
 
 - [KeyframeEffectParameters](../wiki/KeyframeEffectParameters)
-- [KeyframesFactory](../wiki/KeyframesFactory)
-- [KeyframesFactoryKeyframesRuleNameTypeError](../wiki/KeyframesFactoryKeyframesRuleNameTypeError)
-- [KeyframesFactorySourceTypeError](../wiki/KeyframesFactorySourceTypeError)
 - [ParsedKeyframes](../wiki/ParsedKeyframes)
 
 ### Type Aliases

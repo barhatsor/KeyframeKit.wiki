@@ -1,20 +1,16 @@
-[**KeyframeKit.js**](README.md)
-
-***
-
 # KeyframeKit.js
 
 ## Classes
 
-- [KeyframeEffectParameters](KeyframeEffectParameters.md)
-- [ParsedKeyframes](ParsedKeyframes.md)
+- [KeyframeEffectParameters](../wiki/KeyframeEffectParameters)
+- [ParsedKeyframes](../wiki/ParsedKeyframes)
 
 ## Type Aliases
 
-- [KeyframeArgument](KeyframeArgument.md)
-- [KeyframesFactorySource](KeyframesFactorySource.md)
-- [ParsedKeyframesRules](ParsedKeyframesRules.md)
+- [KeyframeArgument](../wiki/KeyframeArgument)
+- [KeyframesFactorySource](../wiki/KeyframesFactorySource)
+- [ParsedKeyframesRules](../wiki/ParsedKeyframesRules)
 
 ## Variables
 
-- [default](default.md)
+- [default](../wiki/default)
