@@ -2,18 +2,18 @@
 
 ### Classes
 
-- [KeyframeEffectParameters](../wiki/Class.KeyframeEffectParameters)
-- [KeyframesFactory](../wiki/Class.KeyframesFactory)
-- [KeyframesFactoryKeyframesRuleNameTypeError](../wiki/Class.KeyframesFactoryKeyframesRuleNameTypeError)
-- [KeyframesFactorySourceTypeError](../wiki/Class.KeyframesFactorySourceTypeError)
-- [ParsedKeyframes](../wiki/Class.ParsedKeyframes)
+- [KeyframeEffectParameters](../wiki/KeyframeEffectParameters)
+- [KeyframesFactory](../wiki/KeyframesFactory)
+- [KeyframesFactoryKeyframesRuleNameTypeError](../wiki/KeyframesFactoryKeyframesRuleNameTypeError)
+- [KeyframesFactorySourceTypeError](../wiki/KeyframesFactorySourceTypeError)
+- [ParsedKeyframes](../wiki/ParsedKeyframes)
 
 ### Type Aliases
 
-- [KeyframeArgument](../wiki/TypeAlias.KeyframeArgument)
-- [KeyframesFactorySource](../wiki/TypeAlias.KeyframesFactorySource)
-- [ParsedKeyframesRules](../wiki/TypeAlias.ParsedKeyframesRules)
+- [KeyframeArgument](../wiki/KeyframeArgument)
+- [KeyframesFactorySource](../wiki/KeyframesFactorySource)
+- [ParsedKeyframesRules](../wiki/ParsedKeyframesRules)
 
 ### Variables
 
-- [default](../wiki/Variable.default)
+- [default](../wiki/default)
