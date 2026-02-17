@@ -1,9 +1,12 @@
 ## [KeyframeKit](../wiki)
 
+### Modules
+
+- [<internal>](../wiki/<internal>)
+
 ### Classes
 
 - [KeyframeEffectParameters](../wiki/Class.KeyframeEffectParameters)
-- [KeyframesFactory](../wiki/Class.KeyframesFactory)
 - [ParsedKeyframes](../wiki/Class.ParsedKeyframes)
 
 ### Type Aliases
